@@ -20,7 +20,7 @@
 <div class="form-group">
 <label>Algorithme</label>
 <select name="algo" id="algo">
-    <option value="cesar" <?php if (($algo ?? '')=="cesar") echo"selected"?>>César</option>
+    <option value="cesar" <?php if (($algo ?? '')=="cesar") echo"selected"?>>Cesar</option>
     <option value="affine" <?php if (($algo ?? '')=="affine") echo"selected"?>>Affine</option>
     <option value="vigenere" <?php if (($algo ?? '')=="vigenere") echo"selected"?>>Vigenère</option>
     <option value="autokey" <?php if (($algo ?? '')=="autokey") echo"selected"?>>Autokey</option>
